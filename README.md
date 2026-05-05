@@ -9,4 +9,4 @@ A Streamlit web app that generates professional emails using Groq LLM API.
 - Secure API handling using environment variables
 - Deployed on Streamlit Cloud
 
-🔗 Live Demo: https://your-app.streamlit.app
+🔗 Live Demo: https://genai-email-generator-fdbsr2fvymtmntdq5uxsnz.streamlit.app/
